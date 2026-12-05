@@ -12,7 +12,7 @@
     "uptimeYear": "99.75%",
     "time": 565,
     "timeDay": 869,
-    "timeWeek": 763,
+    "timeWeek": 779,
     "timeMonth": 774,
     "timeYear": 656,
     "dailyMinutesDown": {
@@ -42,7 +42,7 @@
     "uptimeYear": "93.89%",
     "time": 538,
     "timeDay": 833,
-    "timeWeek": 761,
+    "timeWeek": 776,
     "timeMonth": 769,
     "timeYear": 633,
     "dailyMinutesDown": {
@@ -93,7 +93,7 @@
     "uptimeYear": "98.31%",
     "time": 748,
     "timeDay": 855,
-    "timeWeek": 755,
+    "timeWeek": 772,
     "timeMonth": 761,
     "timeYear": 748,
     "dailyMinutesDown": {
@@ -120,7 +120,7 @@
     "uptimeYear": "96.94%",
     "time": 1073,
     "timeDay": 1394,
-    "timeWeek": 1192,
+    "timeWeek": 1220,
     "timeMonth": 1189,
     "timeYear": 1241,
     "dailyMinutesDown": {
@@ -161,7 +161,7 @@
     "uptimeYear": "95.55%",
     "time": 1705,
     "timeDay": 986,
-    "timeWeek": 1125,
+    "timeWeek": 1162,
     "timeMonth": 1161,
     "timeYear": 1749,
     "dailyMinutesDown": {
@@ -197,10 +197,10 @@
     "slug": "zulip-uruguay",
     "status": "down",
     "uptime": "98.15%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "67.15%",
-    "uptimeMonth": "91.57%",
-    "uptimeYear": "95.40%",
+    "uptimeDay": "87.20%",
+    "uptimeWeek": "66.87%",
+    "uptimeMonth": "91.15%",
+    "uptimeYear": "95.36%",
     "time": 1077,
     "timeDay": 2598,
     "timeWeek": 1612,
@@ -241,7 +241,7 @@
       "2026-11-30": 714,
       "2026-11-29": 1440,
       "2026-11-28": 1157,
-      "2026-12-05": 0
+      "2026-12-05": 184
     }
   },
   {
@@ -257,7 +257,7 @@
     "uptimeYear": "98.42%",
     "time": 869,
     "timeDay": 1493,
-    "timeWeek": 1355,
+    "timeWeek": 1372,
     "timeMonth": 1362,
     "timeYear": 1098,
     "dailyMinutesDown": {
@@ -296,7 +296,7 @@
     "uptimeYear": "98.43%",
     "time": 442,
     "timeDay": 667,
-    "timeWeek": 595,
+    "timeWeek": 605,
     "timeMonth": 614,
     "timeYear": 510,
     "dailyMinutesDown": {
@@ -334,7 +334,7 @@
     "uptimeYear": "98.43%",
     "time": 559,
     "timeDay": 829,
-    "timeWeek": 760,
+    "timeWeek": 781,
     "timeMonth": 766,
     "timeYear": 638,
     "dailyMinutesDown": {
@@ -373,7 +373,7 @@
     "uptimeYear": "98.45%",
     "time": 518,
     "timeDay": 919,
-    "timeWeek": 735,
+    "timeWeek": 754,
     "timeMonth": 723,
     "timeYear": 591,
     "dailyMinutesDown": {
@@ -410,7 +410,7 @@
     "uptimeYear": "98.45%",
     "time": 531,
     "timeDay": 918,
-    "timeWeek": 737,
+    "timeWeek": 753,
     "timeMonth": 728,
     "timeYear": 608,
     "dailyMinutesDown": {
@@ -447,7 +447,7 @@
     "uptimeYear": "99.38%",
     "time": 1791,
     "timeDay": 2035,
-    "timeWeek": 1764,
+    "timeWeek": 1798,
     "timeMonth": 1799,
     "timeYear": 1791,
     "dailyMinutesDown": {
