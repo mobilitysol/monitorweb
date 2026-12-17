@@ -14,7 +14,7 @@
     "timeDay": 811,
     "timeWeek": 821,
     "timeMonth": 775,
-    "timeYear": 670,
+    "timeYear": 672,
     "dailyMinutesDown": {
       "2026-01-25": 26,
       "2026-02-26": 231,
@@ -44,7 +44,7 @@
     "timeDay": 785,
     "timeWeek": 813,
     "timeMonth": 772,
-    "timeYear": 648,
+    "timeYear": 650,
     "dailyMinutesDown": {
       "2026-01-25": 26,
       "2026-02-06": 124,
@@ -122,7 +122,7 @@
     "timeDay": 1148,
     "timeWeek": 1246,
     "timeMonth": 1193,
-    "timeYear": 1266,
+    "timeYear": 1278,
     "dailyMinutesDown": {
       "2025-12-20": 91,
       "2025-12-21": 64,
@@ -161,7 +161,7 @@
     "timeDay": 1063,
     "timeWeek": 1035,
     "timeMonth": 1095,
-    "timeYear": 1732,
+    "timeYear": 1733,
     "dailyMinutesDown": {
       "2026-01-18": 25,
       "2026-01-22": 41,
@@ -193,17 +193,17 @@
     "url": "https://zulip.mobilitysol.com:2443/",
     "icon": "https://icons.duckduckgo.com/ip3/zulip.mobilitysol.com.ico",
     "slug": "zulip-uruguay",
-    "status": "down",
-    "uptime": "98.05%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "94.67%",
-    "uptimeMonth": "85.67%",
-    "uptimeYear": "94.84%",
-    "time": 1088,
-    "timeDay": 1530,
-    "timeWeek": 1504,
-    "timeMonth": 1434,
-    "timeYear": 1160,
+    "status": "up",
+    "uptime": "98.03%",
+    "uptimeDay": "75.38%",
+    "uptimeWeek": "91.21%",
+    "uptimeMonth": "84.87%",
+    "uptimeYear": "94.78%",
+    "time": 1089,
+    "timeDay": 1596,
+    "timeWeek": 1524,
+    "timeMonth": 1442,
+    "timeYear": 1162,
     "dailyMinutesDown": {
       "2026-01-10": 146,
       "2026-01-19": 793,
@@ -240,7 +240,8 @@
       "2026-12-06": 1246,
       "2026-12-05": 1185,
       "2026-12-11": 532,
-      "2026-12-16": 5
+      "2026-12-17": 25,
+      "2026-12-16": 330
     }
   },
   {
@@ -253,12 +254,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.43%",
+    "uptimeYear": "98.44%",
     "time": 979,
     "timeDay": 1453,
     "timeWeek": 1450,
     "timeMonth": 1379,
-    "timeYear": 1131,
+    "timeYear": 1135,
     "dailyMinutesDown": {
       "2025-12-20": 89,
       "2025-12-21": 63,
@@ -294,7 +295,7 @@
     "timeDay": 628,
     "timeWeek": 652,
     "timeMonth": 626,
-    "timeYear": 524,
+    "timeYear": 525,
     "dailyMinutesDown": {
       "2025-12-20": 88,
       "2025-12-21": 61,
@@ -330,7 +331,7 @@
     "timeDay": 726,
     "timeWeek": 809,
     "timeMonth": 779,
-    "timeYear": 654,
+    "timeYear": 655,
     "dailyMinutesDown": {
       "2025-12-20": 86,
       "2025-12-21": 60,
@@ -367,7 +368,7 @@
     "timeDay": 727,
     "timeWeek": 788,
     "timeMonth": 736,
-    "timeYear": 606,
+    "timeYear": 607,
     "dailyMinutesDown": {
       "2025-12-20": 85,
       "2025-12-21": 58,
@@ -402,7 +403,7 @@
     "timeDay": 734,
     "timeWeek": 768,
     "timeMonth": 740,
-    "timeYear": 613,
+    "timeYear": 614,
     "dailyMinutesDown": {
       "2025-12-20": 85,
       "2025-12-21": 55,
@@ -428,11 +429,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "metabase-uy",
     "status": "down",
-    "uptime": "98.65%",
-    "uptimeDay": "55.44%",
-    "uptimeWeek": "93.63%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "98.65%",
+    "uptime": "98.18%",
+    "uptimeDay": "30.82%",
+    "uptimeWeek": "90.12%",
+    "uptimeMonth": "97.73%",
+    "uptimeYear": "98.18%",
     "time": 1811,
     "timeDay": 0,
     "timeWeek": 2070,
@@ -440,7 +441,8 @@
     "timeYear": 1811,
     "dailyMinutesDown": {
       "2026-11-14": 353,
-      "2026-12-16": 642
+      "2026-12-17": 30,
+      "2026-12-16": 966
     }
   }
 ]
