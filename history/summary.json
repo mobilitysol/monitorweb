@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "server-mobility-produccion",
     "status": "down",
-    "uptime": "99.62%",
+    "uptime": "99.61%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "81.84%",
-    "uptimeMonth": "95.82%",
-    "uptimeYear": "99.40%",
+    "uptimeWeek": "80.82%",
+    "uptimeMonth": "95.59%",
+    "uptimeYear": "99.38%",
     "time": 580,
     "timeDay": 0,
     "timeWeek": 820,
@@ -27,7 +27,7 @@
       "2026-05-27": 118,
       "2026-07-28": 53,
       "2026-11-14": 401,
-      "2026-12-19": 291,
+      "2026-12-19": 394,
       "2026-12-18": 1440,
       "2026-12-17": 100
     }
@@ -38,11 +38,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "server-mobility-testing",
     "status": "down",
-    "uptime": "97.54%",
-    "uptimeDay": "9.61%",
-    "uptimeWeek": "84.92%",
-    "uptimeMonth": "94.11%",
-    "uptimeYear": "93.60%",
+    "uptime": "97.53%",
+    "uptimeDay": "2.42%",
+    "uptimeWeek": "83.89%",
+    "uptimeMonth": "93.88%",
+    "uptimeYear": "93.58%",
     "time": 554,
     "timeDay": 0,
     "timeWeek": 818,
@@ -83,7 +83,7 @@
       "2026-11-27": 1058,
       "2026-12-18": 1135,
       "2026-12-17": 95,
-      "2026-12-19": 291
+      "2026-12-19": 394
     }
   },
   {
@@ -202,13 +202,13 @@
     "url": "https://zulip.mobilitysol.com:2443/",
     "icon": "https://icons.duckduckgo.com/ip3/zulip.mobilitysol.com.ico",
     "slug": "zulip-uruguay",
-    "status": "up",
+    "status": "down",
     "uptime": "98.02%",
-    "uptimeDay": "73.17%",
-    "uptimeWeek": "92.65%",
-    "uptimeMonth": "83.99%",
+    "uptimeDay": "72.81%",
+    "uptimeWeek": "92.60%",
+    "uptimeMonth": "83.98%",
     "uptimeYear": "94.70%",
-    "time": 1092,
+    "time": 1093,
     "timeDay": 1225,
     "timeWeek": 1420,
     "timeMonth": 1433,
@@ -251,7 +251,8 @@
       "2026-12-11": 532,
       "2026-12-17": 25,
       "2026-12-16": 330,
-      "2026-12-18": 386
+      "2026-12-18": 386,
+      "2026-12-19": 5
     }
   },
   {
@@ -444,11 +445,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "metabase-uy",
     "status": "down",
-    "uptime": "94.63%",
-    "uptimeDay": "12.65%",
-    "uptimeWeek": "62.42%",
-    "uptimeMonth": "91.35%",
-    "uptimeYear": "94.63%",
+    "uptime": "94.50%",
+    "uptimeDay": "5.45%",
+    "uptimeWeek": "61.39%",
+    "uptimeMonth": "91.12%",
+    "uptimeYear": "94.50%",
     "time": 1815,
     "timeDay": 0,
     "timeWeek": 2112,
@@ -459,7 +460,7 @@
       "2026-12-18": 1091,
       "2026-12-17": 1440,
       "2026-12-16": 966,
-      "2026-12-19": 291
+      "2026-12-19": 395
     }
   }
 ]
