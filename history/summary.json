@@ -7,9 +7,9 @@
     "status": "down",
     "uptime": "99.46%",
     "uptimeDay": "26.39%",
-    "uptimeWeek": "43.26%",
-    "uptimeMonth": "86.94%",
-    "uptimeYear": "98.66%",
+    "uptimeWeek": "41.82%",
+    "uptimeMonth": "86.61%",
+    "uptimeYear": "98.63%",
     "time": 584,
     "timeDay": 639,
     "timeWeek": 789,
@@ -32,7 +32,7 @@
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 100,
-      "2026-12-22": 133
+      "2026-12-22": 279
     }
   },
   {
@@ -43,9 +43,9 @@
     "status": "down",
     "uptime": "97.39%",
     "uptimeDay": "26.73%",
-    "uptimeWeek": "46.38%",
-    "uptimeMonth": "85.25%",
-    "uptimeYear": "92.86%",
+    "uptimeWeek": "44.94%",
+    "uptimeMonth": "84.92%",
+    "uptimeYear": "92.84%",
     "time": 558,
     "timeDay": 648,
     "timeWeek": 790,
@@ -89,7 +89,7 @@
       "2026-12-21": 1167,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
-      "2026-12-22": 128
+      "2026-12-22": 274
     }
   },
   {
@@ -98,11 +98,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "server-wildfly-37",
     "status": "down",
-    "uptime": "98.28%",
-    "uptimeDay": "91.42%",
-    "uptimeWeek": "94.85%",
-    "uptimeMonth": "96.40%",
-    "uptimeYear": "98.28%",
+    "uptime": "98.24%",
+    "uptimeDay": "81.33%",
+    "uptimeWeek": "93.40%",
+    "uptimeMonth": "96.07%",
+    "uptimeYear": "98.24%",
     "time": 749,
     "timeDay": 0,
     "timeWeek": 756,
@@ -118,7 +118,7 @@
       "2026-11-14": 392,
       "2026-11-27": 1058,
       "2026-12-18": 396,
-      "2026-12-22": 124
+      "2026-12-22": 269
     }
   },
   {
@@ -211,7 +211,7 @@
     "slug": "zulip-uruguay",
     "status": "up",
     "uptime": "97.88%",
-    "uptimeDay": "28.13%",
+    "uptimeDay": "38.22%",
     "uptimeWeek": "55.29%",
     "uptimeMonth": "75.39%",
     "uptimeYear": "93.99%",
@@ -450,11 +450,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "metabase-uy",
     "status": "down",
-    "uptime": "90.20%",
+    "uptime": "90.04%",
     "uptimeDay": "29.77%",
-    "uptimeWeek": "24.32%",
-    "uptimeMonth": "82.59%",
-    "uptimeYear": "90.20%",
+    "uptimeWeek": "22.88%",
+    "uptimeMonth": "82.25%",
+    "uptimeYear": "90.04%",
     "time": 1809,
     "timeDay": 1479,
     "timeWeek": 2093,
@@ -468,7 +468,7 @@
       "2026-12-21": 1167,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
-      "2026-12-22": 85
+      "2026-12-22": 230
     }
   }
 ]
