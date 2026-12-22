@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "server-mobility-produccion",
     "status": "down",
-    "uptime": "99.47%",
+    "uptime": "99.46%",
     "uptimeDay": "26.39%",
-    "uptimeWeek": "44.10%",
-    "uptimeMonth": "87.14%",
-    "uptimeYear": "98.68%",
-    "time": 583,
+    "uptimeWeek": "43.26%",
+    "uptimeMonth": "86.94%",
+    "uptimeYear": "98.66%",
+    "time": 584,
     "timeDay": 639,
     "timeWeek": 789,
-    "timeMonth": 774,
+    "timeMonth": 770,
     "timeYear": 678,
     "dailyMinutesDown": {
       "2026-01-25": 26,
@@ -32,7 +32,7 @@
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 100,
-      "2026-12-22": 49
+      "2026-12-22": 133
     }
   },
   {
@@ -43,13 +43,13 @@
     "status": "down",
     "uptime": "97.39%",
     "uptimeDay": "26.73%",
-    "uptimeWeek": "47.22%",
-    "uptimeMonth": "85.44%",
-    "uptimeYear": "92.88%",
-    "time": 557,
+    "uptimeWeek": "46.38%",
+    "uptimeMonth": "85.25%",
+    "uptimeYear": "92.86%",
+    "time": 558,
     "timeDay": 648,
     "timeWeek": 790,
-    "timeMonth": 774,
+    "timeMonth": 772,
     "timeYear": 657,
     "dailyMinutesDown": {
       "2026-01-25": 26,
@@ -89,7 +89,7 @@
       "2026-12-21": 1167,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
-      "2026-12-22": 44
+      "2026-12-22": 128
     }
   },
   {
@@ -98,15 +98,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "server-wildfly-37",
     "status": "down",
-    "uptime": "98.31%",
-    "uptimeDay": "97.26%",
-    "uptimeWeek": "95.68%",
-    "uptimeMonth": "96.59%",
-    "uptimeYear": "98.31%",
+    "uptime": "98.28%",
+    "uptimeDay": "91.42%",
+    "uptimeWeek": "94.85%",
+    "uptimeMonth": "96.40%",
+    "uptimeYear": "98.28%",
     "time": 749,
     "timeDay": 0,
     "timeWeek": 756,
-    "timeMonth": 763,
+    "timeMonth": 760,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-05-27": 219,
@@ -118,7 +118,7 @@
       "2026-11-14": 392,
       "2026-11-27": 1058,
       "2026-12-18": 396,
-      "2026-12-22": 39
+      "2026-12-22": 124
     }
   },
   {
@@ -126,16 +126,16 @@
     "url": "https://mobilitysol.com",
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "mobility-solutions-web",
-    "status": "down",
-    "uptime": "98.99%",
-    "uptimeDay": "97.59%",
-    "uptimeWeek": "95.77%",
-    "uptimeMonth": "99.03%",
-    "uptimeYear": "96.90%",
-    "time": 1103,
-    "timeDay": 0,
-    "timeWeek": 1171,
-    "timeMonth": 1189,
+    "status": "up",
+    "uptime": "98.98%",
+    "uptimeDay": "92.14%",
+    "uptimeWeek": "95.00%",
+    "uptimeMonth": "98.85%",
+    "uptimeYear": "96.89%",
+    "time": 1105,
+    "timeDay": 1192,
+    "timeWeek": 1174,
+    "timeMonth": 1183,
     "timeYear": 1292,
     "dailyMinutesDown": {
       "2026-01-05": 58,
@@ -157,7 +157,7 @@
       "2026-09-03": 515,
       "2026-11-14": 387,
       "2026-12-18": 391,
-      "2026-12-22": 35
+      "2026-12-22": 113
     }
   },
   {
@@ -165,17 +165,17 @@
     "url": "https://clip.interclip.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/clip.interclip.com.ico",
     "slug": "nextcloud-clip-uruguay",
-    "status": "down",
-    "uptime": "98.04%",
-    "uptimeDay": "97.61%",
-    "uptimeWeek": "95.78%",
-    "uptimeMonth": "99.03%",
-    "uptimeYear": "95.47%",
-    "time": 1671,
-    "timeDay": 54,
-    "timeWeek": 781,
-    "timeMonth": 1004,
-    "timeYear": 1713,
+    "status": "up",
+    "uptime": "98.03%",
+    "uptimeDay": "92.15%",
+    "uptimeWeek": "95.00%",
+    "uptimeMonth": "98.85%",
+    "uptimeYear": "95.45%",
+    "time": 1670,
+    "timeDay": 645,
+    "timeWeek": 823,
+    "timeMonth": 1002,
+    "timeYear": 1712,
     "dailyMinutesDown": {
       "2026-01-18": 25,
       "2026-01-22": 41,
@@ -201,7 +201,7 @@
       "2026-11-05": 76,
       "2026-11-14": 387,
       "2026-12-18": 391,
-      "2026-12-22": 34
+      "2026-12-22": 113
     }
   },
   {
@@ -209,17 +209,17 @@
     "url": "https://zulip.mobilitysol.com:2443/",
     "icon": "https://icons.duckduckgo.com/ip3/zulip.mobilitysol.com.ico",
     "slug": "zulip-uruguay",
-    "status": "down",
+    "status": "up",
     "uptime": "97.88%",
-    "uptimeDay": "27.75%",
-    "uptimeWeek": "56.07%",
-    "uptimeMonth": "75.57%",
-    "uptimeYear": "94.00%",
-    "time": 1095,
-    "timeDay": 1123,
-    "timeWeek": 1395,
-    "timeMonth": 1439,
-    "timeYear": 1167,
+    "uptimeDay": "28.13%",
+    "uptimeWeek": "55.29%",
+    "uptimeMonth": "75.39%",
+    "uptimeYear": "93.99%",
+    "time": 1096,
+    "timeDay": 1424,
+    "timeWeek": 1432,
+    "timeMonth": 1446,
+    "timeYear": 1169,
     "dailyMinutesDown": {
       "2026-01-10": 146,
       "2026-01-19": 793,
@@ -262,7 +262,7 @@
       "2026-12-21": 1167,
       "2026-12-20": 1440,
       "2026-12-19": 1051,
-      "2026-12-22": 30
+      "2026-12-22": 108
     }
   },
   {
@@ -270,17 +270,17 @@
     "url": "https://www.interclip.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.interclip.com.ico",
     "slug": "clip-connections-web",
-    "status": "down",
+    "status": "up",
     "uptime": "99.29%",
-    "uptimeDay": "98.28%",
-    "uptimeWeek": "95.97%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "98.39%",
-    "time": 994,
-    "timeDay": 0,
-    "timeWeek": 1347,
-    "timeMonth": 1366,
-    "timeYear": 1151,
+    "uptimeDay": "92.82%",
+    "uptimeWeek": "95.19%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "98.37%",
+    "time": 996,
+    "timeDay": 1350,
+    "timeWeek": 1348,
+    "timeMonth": 1360,
+    "timeYear": 1152,
     "dailyMinutesDown": {
       "2026-01-05": 58,
       "2026-01-25": 26,
@@ -298,7 +298,7 @@
       "2026-09-03": 506,
       "2026-11-14": 377,
       "2026-12-18": 381,
-      "2026-12-22": 25
+      "2026-12-22": 103
     }
   },
   {
@@ -306,16 +306,16 @@
     "url": "https://pastasblanes.deliverysol.com/",
     "icon": "https://icons.duckduckgo.com/ip3/pastasblanes.deliverysol.com.ico",
     "slug": "pastas-blanes-web",
-    "status": "down",
-    "uptime": "99.05%",
-    "uptimeDay": "98.61%",
-    "uptimeWeek": "96.07%",
-    "uptimeMonth": "99.09%",
-    "uptimeYear": "98.40%",
-    "time": 459,
-    "timeDay": 0,
-    "timeWeek": 604,
-    "timeMonth": 619,
+    "status": "up",
+    "uptime": "99.04%",
+    "uptimeDay": "93.16%",
+    "uptimeWeek": "95.29%",
+    "uptimeMonth": "98.92%",
+    "uptimeYear": "98.38%",
+    "time": 460,
+    "timeDay": 593,
+    "timeWeek": 603,
+    "timeMonth": 616,
     "timeYear": 532,
     "dailyMinutesDown": {
       "2026-01-05": 57,
@@ -334,7 +334,7 @@
       "2026-09-03": 496,
       "2026-11-14": 372,
       "2026-12-18": 377,
-      "2026-12-22": 20
+      "2026-12-22": 99
     }
   },
   {
@@ -342,16 +342,16 @@
     "url": "https://pizzariing.uy",
     "icon": "https://icons.duckduckgo.com/ip3/pizzariing.uy.ico",
     "slug": "pizza-riing-web",
-    "status": "down",
+    "status": "up",
     "uptime": "99.31%",
-    "uptimeDay": "98.95%",
-    "uptimeWeek": "96.16%",
-    "uptimeMonth": "99.12%",
-    "uptimeYear": "98.40%",
-    "time": 578,
-    "timeDay": 0,
-    "timeWeek": 761,
-    "timeMonth": 761,
+    "uptimeDay": "93.49%",
+    "uptimeWeek": "95.38%",
+    "uptimeMonth": "98.94%",
+    "uptimeYear": "98.38%",
+    "time": 580,
+    "timeDay": 728,
+    "timeWeek": 757,
+    "timeMonth": 752,
     "timeYear": 664,
     "dailyMinutesDown": {
       "2025-12-25": 26,
@@ -371,7 +371,7 @@
       "2026-09-03": 487,
       "2026-11-14": 367,
       "2026-12-18": 372,
-      "2026-12-22": 15
+      "2026-12-22": 94
     }
   },
   {
@@ -379,16 +379,16 @@
     "url": "https://pizzatime.uy",
     "icon": "https://icons.duckduckgo.com/ip3/pizzatime.uy.ico",
     "slug": "pizza-time-web",
-    "status": "down",
+    "status": "up",
     "uptime": "99.31%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "96.26%",
-    "uptimeMonth": "99.14%",
-    "uptimeYear": "98.42%",
-    "time": 537,
-    "timeDay": 0,
-    "timeWeek": 737,
-    "timeMonth": 734,
+    "uptimeDay": "93.83%",
+    "uptimeWeek": "95.48%",
+    "uptimeMonth": "98.96%",
+    "uptimeYear": "98.40%",
+    "time": 538,
+    "timeDay": 717,
+    "timeWeek": 734,
+    "timeMonth": 731,
     "timeYear": 615,
     "dailyMinutesDown": {
       "2026-01-05": 27,
@@ -406,7 +406,7 @@
       "2026-09-03": 478,
       "2026-11-14": 363,
       "2026-12-18": 367,
-      "2026-12-22": 10
+      "2026-12-22": 89
     }
   },
   {
@@ -414,15 +414,15 @@
     "url": "https://saborypico.uy/",
     "icon": "https://icons.duckduckgo.com/ip3/saborypico.uy.ico",
     "slug": "sabor-y-pico",
-    "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "96.35%",
-    "uptimeMonth": "99.16%",
-    "uptimeYear": "98.42%",
-    "time": 550,
-    "timeDay": 0,
-    "timeWeek": 718,
+    "status": "up",
+    "uptime": "99.06%",
+    "uptimeDay": "94.16%",
+    "uptimeWeek": "95.57%",
+    "uptimeMonth": "98.98%",
+    "uptimeYear": "98.41%",
+    "time": 551,
+    "timeDay": 754,
+    "timeWeek": 722,
     "timeMonth": 726,
     "timeYear": 624,
     "dailyMinutesDown": {
@@ -441,7 +441,7 @@
       "2026-09-03": 468,
       "2026-11-14": 358,
       "2026-12-18": 362,
-      "2026-12-22": 6
+      "2026-12-22": 84
     }
   },
   {
@@ -450,15 +450,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/mobilitysol.com.ico",
     "slug": "metabase-uy",
     "status": "down",
-    "uptime": "90.29%",
+    "uptime": "90.20%",
     "uptimeDay": "29.77%",
-    "uptimeWeek": "25.16%",
-    "uptimeMonth": "82.78%",
-    "uptimeYear": "90.29%",
+    "uptimeWeek": "24.32%",
+    "uptimeMonth": "82.59%",
+    "uptimeYear": "90.20%",
     "time": 1809,
     "timeDay": 1479,
     "timeWeek": 2093,
-    "timeMonth": 1837,
+    "timeMonth": 1831,
     "timeYear": 1809,
     "dailyMinutesDown": {
       "2026-11-14": 353,
@@ -468,7 +468,7 @@
       "2026-12-21": 1167,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
-      "2026-12-22": 1
+      "2026-12-22": 85
     }
   }
 ]
